@@ -34,4 +34,10 @@ Report [build issues](https://github.com/mideco-tech/pulse/issues/new?template=b
 
 The RC2a interface and Pulse Kit are distributed under **GNU GPL version 3**. See `LICENSE`, `TERMS.md` and `Kit/LICENSE.md` in the release for terms, third-party notices and attribution. The archive contains no game, translated game code, ready-to-run NRO or Lossless.dll. Only use material you have the right to use and adapt. The builder licence grants no rights to game assets, trademarks or distribution of your personal build.
 
-Pulse is independent of Microsoft, Nintendo and FH1-ReImagined. Names identify compatibility. The test is free. [Supporting MiDeCo](https://boosty.to/mideco) is optional.
+Pulse is independent of Microsoft, Nintendo and FH1-ReImagined. Names identify compatibility.
+
+## Support Pulse
+
+The public test is free. Optional donations help MiDeCo develop and test new releases.
+
+[Boosty](https://boosty.to/mideco/posts/fc3427b5-b667-4138-bb0a-478a6cd10f55) · [Tribute (EUR)](https://web.tribute.tg/d/XWS) · [Tribute (USD)](https://web.tribute.tg/d/XX6)
