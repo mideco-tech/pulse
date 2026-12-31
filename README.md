@@ -11,7 +11,7 @@
 
 Pulse is MiDeCo's homebrew project for running a locally built version of *Forza Horizon* (2012) on Nintendo Switch 2. The current work focuses on responsive steering, consistent frame times and a smoother first drive.
 
-**T110 is in private testing.** Pulse Builder T110 RC1 is a developer build. It requires compatible C++ sources and local effects. A retail game folder alone is insufficient. This repository contains project documentation only. There is no public download or sign-up yet.
+**We're preparing Pulse Builder for release.** We're testing T110 RC1 on Windows, macOS and Linux. This version requires compatible, pre-generated C++ sources and local graphics effect files. A game folder alone is insufficient. This repository currently contains the project overview and test results.
 
 ## What we are testing
 
