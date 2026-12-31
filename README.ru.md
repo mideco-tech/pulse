@@ -40,4 +40,7 @@ Pulse не связан с Microsoft, Nintendo и FH1-ReImagined. Названи
 
 Участие в тесте бесплатное. По желанию можно поддержать MiDeCo и помочь с разработкой и тестированием новых версий.
 
-[Boosty](https://boosty.to/mideco/posts/8d9eced5-4587-47d5-a25e-163d004f60e9) · [Tribute в рублях](https://web.tribute.tg/d/XX4)
+<p>
+  <a href="https://boosty.to/mideco/posts/8d9eced5-4587-47d5-a25e-163d004f60e9"><img src="docs/support/boosty.svg" width="144" height="44" alt="Поддержать на Boosty"></a>
+  <a href="https://web.tribute.tg/d/XX4"><img src="docs/support/tribute-rub.svg" width="144" height="44" alt="Поддержать на Tribute в рублях"></a>
+</p>

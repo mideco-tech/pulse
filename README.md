@@ -40,4 +40,8 @@ Pulse is independent of Microsoft, Nintendo and FH1-ReImagined. Names identify c
 
 The public test is free. Optional donations help MiDeCo develop and test new releases.
 
-[Boosty](https://boosty.to/mideco/posts/fc3427b5-b667-4138-bb0a-478a6cd10f55) · [Tribute (EUR)](https://web.tribute.tg/d/XWS) · [Tribute (USD)](https://web.tribute.tg/d/XX6)
+<p>
+  <a href="https://boosty.to/mideco/posts/fc3427b5-b667-4138-bb0a-478a6cd10f55"><img src="docs/support/boosty.svg" width="144" height="44" alt="Support on Boosty"></a>
+  <a href="https://web.tribute.tg/d/XWS"><img src="docs/support/tribute-eur.svg" width="144" height="44" alt="Support on Tribute in EUR"></a>
+  <a href="https://web.tribute.tg/d/XX6"><img src="docs/support/tribute-usd.svg" width="144" height="44" alt="Support on Tribute in USD"></a>
+</p>
