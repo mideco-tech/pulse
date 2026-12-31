@@ -45,3 +45,34 @@ The public test is free. Optional donations help MiDeCo develop and test new rel
   <a href="https://web.tribute.tg/d/XWS"><img src="docs/support/tribute-eur.svg" width="144" height="44" alt="Support on Tribute in EUR"></a>
   <a href="https://web.tribute.tg/d/XX6"><img src="docs/support/tribute-usd.svg" width="144" height="44" alt="Support on Tribute in USD"></a>
 </p>
+
+<details>
+<summary><strong>Donate with crypto</strong></summary>
+
+Use only the network shown for each asset. Check the address in your wallet before sending.
+
+**Bitcoin (BTC)** · Network Bitcoin
+
+```text
+bc1qnqcc3vqmkc9jkev7suuypaphre35appau5gell
+```
+
+**Ethereum (ETH)** · Network Ethereum Mainnet
+
+```text
+0x05061Fc8Cf5A2Df093C49bf1c89E6716Bb974A9f
+```
+
+**Solana (SOL)** · Network Solana
+
+```text
+7925obZAL1uaXzzBT82qPYjBawaTD1UWR1isQYLkoH2B
+```
+
+**Tether (USDT)** · Network TRON (TRC-20)
+
+```text
+TSMK3dA9XGZ27HnmsFPvccEiuMVvhvAhjB
+```
+
+</details>

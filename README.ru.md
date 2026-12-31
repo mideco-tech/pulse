@@ -44,3 +44,34 @@ Pulse не связан с Microsoft, Nintendo и FH1-ReImagined. Названи
   <a href="https://boosty.to/mideco/posts/8d9eced5-4587-47d5-a25e-163d004f60e9"><img src="docs/support/boosty.svg" width="144" height="44" alt="Поддержать на Boosty"></a>
   <a href="https://web.tribute.tg/d/XX4"><img src="docs/support/tribute-rub.svg" width="144" height="44" alt="Поддержать на Tribute в рублях"></a>
 </p>
+
+<details>
+<summary><strong>Поддержать криптовалютой</strong></summary>
+
+Выбери монету и отправляй её только в указанной сети. Перед переводом сверь адрес в кошельке.
+
+**Bitcoin (BTC)** · Сеть Bitcoin
+
+```text
+bc1qnqcc3vqmkc9jkev7suuypaphre35appau5gell
+```
+
+**Ethereum (ETH)** · Сеть Ethereum Mainnet
+
+```text
+0x05061Fc8Cf5A2Df093C49bf1c89E6716Bb974A9f
+```
+
+**Solana (SOL)** · Сеть Solana
+
+```text
+7925obZAL1uaXzzBT82qPYjBawaTD1UWR1isQYLkoH2B
+```
+
+**Tether (USDT)** · Сеть TRON (TRC-20)
+
+```text
+TSMK3dA9XGZ27HnmsFPvccEiuMVvhvAhjB
+```
+
+</details>
