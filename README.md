@@ -18,6 +18,7 @@ Pulse is MiDeCo's independent homebrew project for running *Forza Horizon* (2012
 1. Open [the release](https://github.com/mideco-tech/pulse/releases/tag/t110-rc2a) and pick **`Pulse-Builder-T110-RC2a.zip`** under **Assets**. The automatic GitHub source archives contain this documentation. The named ZIP includes the builder source, Kit, instructions and licences.
 2. [Verify the checksum and check your files](docs/build.md) with Python 3.11 or later. This check works offline without Docker.
 3. After the check passes, use Git and local Docker with Buildx to build the application. Back up `/switch/pulse/` before testing it.
+4. [Copy the files to your microSD card](docs/build.md#5-where-to-copy-files-on-switch-2). Copy `pulse-t110.nro` as `/switch/pulse-t110-rc2a.nro`. Copy the contents of your game folder, including `default.xex` and `media`, to `/switch/pulse/game_root/`. Keep `build-report.json` on your computer. You need KaiHEN to run the app.
 
 **Test coverage.** We built RC2a from a compatible desktop project on Windows and checked startup and a short drive on Switch 2. Full builds on macOS and Linux remain experimental. [Test results and known limitations](docs/testing.md).
 

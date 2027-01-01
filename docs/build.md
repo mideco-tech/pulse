@@ -85,11 +85,39 @@ The desktop interface opens locally in your browser and uses Russian labels. Kee
 
 After an interruption, if **Продолжить** (resume) appears, keep the same inputs and use an empty output folder in the current session. Closing the builder may remove the option to resume. If cleanup fails, check `Kit/README.md` in the archive. Temporary volumes can contain private files.
 
-## 5. Check on Switch 2
+## 5. Where to copy files on Switch 2
 
-1. Close the app and back up `/switch/pulse/`. T110 builds share saves, settings and cache. Check for free space and write access.
-2. On a system already set up for homebrew, copy your personal output as `/switch/pulse-t110-rc2a.nro`. Keep older builds separate. The builder does not write to the card.
-3. Keep the complete resources from your own copy in `/switch/pulse/game_root/` with the original directory layout. If you already use a complete `/switch/game_root/`, keep it and avoid creating a second empty folder.
-4. Choose **Pulse T110 RC2a TEST**. Wait for pipeline preparation and the intro videos. Leave frame generation off for the first drive. While parked, hold **L + R** and press **+**. The Pulse menu does not pause a race.
+Use a Switch 2 with KaiHEN set up. Close the game. If the card already has a `/switch/pulse/` folder, back it up first. All T110 builds share a profile, cache and settings.
+
+**The builder creates two files on your computer. Only the NRO goes on the card.** You also need the complete game data. The builder does not write to the card.
+
+| File or folder on your computer | Destination on the microSD card |
+|---|---|
+| `pulse-t110.nro` in your output folder | Copy it as `/switch/pulse-t110-rc2a.nro`. This name helps keep RC2a separate from other builds. |
+| `build-report.json` | Keep this build report on your computer. |
+| All the files and folders in the game directory containing both `default.xex` and `media` | Copy the **contents** to `/switch/pulse/game_root/`, keeping the directory structure. In the example in step 1, the source is `D:\FH1\game\`. |
+| `Lossless.dll` from your own licensed copy of Lossless Scaling | Optional for LSFG frame generation. Place it at `/switch/pulse/lsfg/Lossless.dll`. Skip this file if you do not use LSFG. |
+
+If you prepared a separate `D:\PulseInput` folder with just the C++ files and effects, use the **complete original game folder** for this step. Leave `generated`, `build`, the builder ZIP and the desktop tools on your computer.
+
+On a new card, the layout starts at the root of the microSD card. Only some of the game files are shown here.
+
+```text
+switch/
+├── pulse-t110-rc2a.nro
+└── pulse/
+    ├── game_root/
+    │   ├── default.xex
+    │   ├── SpeechFacade_default.xex
+    │   ├── XMediaFacade_default.xex
+    │   ├── media/
+    │   └── ...
+    └── lsfg/                  (optional)
+        └── Lossless.dll
+```
+
+**If the game is missing**, check for `/switch/pulse/game_root/default.xex`. An extra `game_root/game/` level will prevent startup. If your card already has a complete `/switch/game_root/`, you can leave it there. Avoid creating an empty `/switch/pulse/game_root/` because it takes priority.
+
+**On first launch**, select **Pulse T110 RC2a TEST** in the homebrew menu. Wait for shader preparation and the intro videos. Pulse creates profile data and caches in `/switch/pulse/data/`. Leave LSFG off for the first drive. While parked, hold **L + R** and press **+**. The Pulse menu does not pause a race.
 
 [Known limitations and feedback](testing.md). Keep your NRO, game code, assets, work volumes and full logs private.
