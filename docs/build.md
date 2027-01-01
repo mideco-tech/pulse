@@ -2,9 +2,35 @@
 
 [Overview](../README.md) · [Release and downloads](https://github.com/mideco-tech/pulse/releases/tag/t110-rc2a) · [Console testing](testing.md) · [По-русски](build.ru.md)
 
-## 1. Check whether your project is compatible
+## 1. Where to get the C++ project and which folder to choose
 
-RC2a needs an existing C++ project. Your project root must contain one of the C++ layouts below and exactly one effects folder. The game installation or launcher alone is insufficient. Only use files you have the right to use and adapt.
+**No programming is required.** The FH1-ReImagined launcher creates the C++ files on your computer when you build the PC version of the game. Pulse Builder RC2a uses those files. Neither the Pulse archive nor the launcher source on GitHub contains a ready-made copy of the game. Use your own copy and only materials you have the right to use and adapt.
+
+### If you already built the PC version
+
+In [FH1-ReImagined 0.5.0](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.5.0), go to **Setup** and click **Open** under **Game and save folder**. If the folder contains both paths in the example below, skip to step 2. You can reuse the existing build.
+
+### If you only have the game
+
+1. Get the [FH1-ReImagined 0.5.0 launcher](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.5.0) for your PC. On Windows you can also use `ForzaHorizon1-ReImagined-0.5.0-Windows-x64.zip`.
+2. Follow the [launcher instructions](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/v0.5.0/README.md#install-with-the-launcher) to select your copy of Forza Horizon (2012) under **Setup**, **Game files**. We tested RC2a with the base game **without Title Update 4 (TU4)**. If you play with TU4, keep your current installation and use a separate data folder for the base game.
+3. Click **Build** and wait for **Built**. You can skip **Prebuild shaders** and go straight to Pulse without playing on the PC. In **Setup**, click **Open** under **Game and save folder**.
+
+### Windows example
+
+If the launcher opens `D:\FH1`, check for these two folders.
+
+```text
+D:\FH1\build\forza-recomp\generated\
+D:\FH1\game\media\
+```
+
+Set **Папка проекта** (project folder) to **`D:\FH1`**, substituting your own path. Selecting just `game` finds the effects but misses the C++ files. Selecting just `generated` misses the effects.
+
+- **Missing generated folder.** The launcher's **Free disk space** action deletes intermediate files even though the game still runs on PC. Use **Rebuild** in **Setup** for the base game. A folder named `generated_tu4` belongs to a different build. Renaming it will not work.
+- **Your media folder is elsewhere.** This can happen with **Use this folder**. Create a separate folder such as `D:\PulseInput`. Copy in both `build/forza-recomp/generated/` and `media/`, preserving those paths. In this example, select `D:\PulseInput` in Pulse. Keep the originals in place. Include only one effects folder.
+
+### What Pulse checks
 
 | Input | Path relative to the project root |
 |---|---|
@@ -12,7 +38,7 @@ RC2a needs an existing C++ project. Your project root must contain one of the C+
 | Or native T110 C++ | `app/generated/`, 631 files |
 | Effects for either profile | `media/` or `game/media/` with `shaders` and `tracks`, 371 effects |
 
-The builder checks file contents. A version label or file count alone cannot confirm compatibility. If you only have the game, wait for an update to these requirements. Installing Docker will not create the missing project.
+The builder checks the contents of the required files. Other build files may also be present. Use the result of **Проверить файлы** in step 3 to confirm compatibility before installing Docker for Pulse.
 
 ## 2. Download and verify
 
@@ -48,7 +74,7 @@ Extract the entire ZIP. Install Python 3.11 or later. Start the builder from the
 | macOS, experimental | `sh "Pulse Builder.command"` |
 | Linux, experimental | `sh "Pulse Builder.sh"` |
 
-The desktop interface opens locally in your browser and uses Russian labels. Keep its address private. Set **Папка проекта** (project folder) to the root from step 1. Paste the path if the folder picker is unavailable. Select **Проверить файлы** (check files). This works offline. If it finds effects but no C++, verify that you selected the prepared project's data directory.
+The desktop interface opens locally in your browser and uses Russian labels. Keep its address private. Set **Папка проекта** (project folder) to the root from step 1. Paste the path if the folder picker is unavailable. Select **Проверить файлы** (check files). This works offline. Look for **Проверка пройдена** (check passed). For an FH1-ReImagined 0.5.0 project, **Файлы C++** (C++ files) should show **608**.
 
 ## 4. Build the application
 

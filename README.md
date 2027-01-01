@@ -13,7 +13,7 @@
 
 Pulse is MiDeCo's independent homebrew project for running *Forza Horizon* (2012) on Nintendo Switch 2. Pulse Builder runs on your computer and builds a personal application from your local files.
 
-**Before you download** – you need an existing compatible FH1-ReImagined 0.5.0 or native T110 C++ project and your own graphics effects. A launcher or game folder alone is insufficient. RC2a does not generate C++ from game executables.
+**Where do I get the C++ project?** When you build the PC version, the FH1-ReImagined 0.5.0 launcher generates these files from your own copy of the game. No programming is required. We tested RC2a with the base game without Title Update 4. Pulse uses the resulting project and the graphics effects from your game. You can also use an existing native T110 project. [How to prepare the project and choose the right folder](docs/build.md).
 
 1. Open [the release](https://github.com/mideco-tech/pulse/releases/tag/t110-rc2a) and pick **`Pulse-Builder-T110-RC2a.zip`** under **Assets**. The automatic GitHub source archives contain this documentation. The named ZIP includes the builder source, Kit, instructions and licences.
 2. [Verify the checksum and check your files](docs/build.md) with Python 3.11 or later. This check works offline without Docker.
@@ -28,13 +28,17 @@ Pulse is MiDeCo's independent homebrew project for running *Forza Horizon* (2012
 - **Controls.** Hold **L + R** and press **+** to open the Pulse menu. You can switch face-button layouts. The menu does not pause the game.
 - **Optional features.** Boost can request higher clock speeds. Frame generation is off by default and requires a separately licensed component.
 
+## Acknowledgements
+
+Our thanks to Dyotson and the [FH1-ReImagined](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined) contributors for sharing their source code and PC launcher. We adapted [their tools](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/tree/b074b1c59a0c667cbf158cf36735b1dbf9de8c5f/tools) to read graphics effects and prepare data for Vulkan. The builder archive lists our changes in `Kit/warm/SOURCE.md` and preserves the [original notice](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/b074b1c59a0c667cbf158cf36735b1dbf9de8c5f/NOTICE.md) in `Kit/notices/FH1-ReImagined.md`.
+
 ## Feedback and licence
 
 Report [build issues](https://github.com/mideco-tech/pulse/issues/new?template=builder.md) or [console issues](https://github.com/mideco-tech/pulse/issues/new?template=gameplay.md) in English or Russian. Include the version and steps to reproduce. Keep source inputs, game files, personal builds, saves, private libraries and full logs off the issue tracker.
 
 The RC2a interface and Pulse Kit are distributed under **GNU GPL version 3**. See `LICENSE`, `TERMS.md` and `Kit/LICENSE.md` in the release for terms, third-party notices and attribution. The archive contains no game, translated game code, ready-to-run NRO or Lossless.dll. Only use material you have the right to use and adapt. The builder licence grants no rights to game assets, trademarks or distribution of your personal build.
 
-Pulse is independent of Microsoft, Nintendo and FH1-ReImagined. Names identify compatibility.
+MiDeCo develops Pulse independently. References to Microsoft, Nintendo and FH1-ReImagined do not imply their endorsement.
 
 ## Support Pulse
 
